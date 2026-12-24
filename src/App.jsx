@@ -102,7 +102,7 @@ function App() {
           <div className="hero-shade" />
           <div className="hero-content">
             <div className="eyebrow"><span /> เที่ยวใกล้กรุง… เติมความสุขได้ทุกวัน <span>✦</span></div>
-            <h1>NAKHON PATHOM<br /><i>Explore</i> <strong>More.</strong></h1>
+            <h1>NAKHON PATHOM<br /><i>Goooooooooo</i> <strong>More.</strong></h1>
             <p>ค้นพบเสน่ห์นครปฐม ในมุมที่คุณอาจยังไม่เคยรู้จัก<br className="desktop-break" /> รวมที่เที่ยว ร้านอาหาร คาเฟ่ และกิจกรรมไว้ในที่เดียว</p>
             <div className="search-box">
               <Search size={19} />
