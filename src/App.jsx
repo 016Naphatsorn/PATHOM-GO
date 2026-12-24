@@ -78,7 +78,7 @@ function App() {
       <header className="topbar">
         <a className="brand" href="#home" aria-label="Nakhon Pathom Explore More">
           <span className="brand-mark"><Landmark size={23} /></span>
-          <span><b>NAKHON PATHOM</b><em>Explore More</em></span>
+          <span><b>NAKHON PATHOM</b><em>Go!</em></span>
         </a>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="เปิดเมนู">
           {menuOpen ? <X size={21} /> : <Menu size={21} />}
